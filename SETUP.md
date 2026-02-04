@@ -157,6 +157,7 @@ Functions work too!
 | `ffi_test.lua` | `luajit` | FFI library demo - calling C functions from Lua |
 | `sdl2_test.lua` | `luajit` | SDL2 window with red background |
 | `shader_test.lua` | `luajit` | OpenGL animated fragment/vertex shader rendering |
+| `mouse_shader_test.lua` | `luajit` | Mouse-reactive shader - SDL2 mouse input controls the effect |
 
 ---
 

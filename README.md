@@ -35,6 +35,7 @@ Expand-Archive -Path "$env:TEMP\glew.zip" -DestinationPath "$env:USERPROFILE\sco
 | `ffi_test.lua` | `luajit ffi_test.lua` | FFI - calling C functions |
 | `sdl2_test.lua` | `luajit sdl2_test.lua` | SDL2 red window |
 | `shader_test.lua` | `luajit shader_test.lua` | OpenGL animated shader |
+| `mouse_shader_test.lua` | `luajit mouse_shader_test.lua` | Mouse-reactive shader (SDL2 input) |
 
 ## License
 
